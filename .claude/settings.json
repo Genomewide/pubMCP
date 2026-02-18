@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "bioresearch-mcp": {
+      "command": "node",
+      "args": ["/Users/dr.crouse/Documents/GitHubProjects/pubMCP/dist/index.js"],
+      "env": {
+        "NCBI_API_KEY": "3164038b9b88adef161172a783ea32602708",
+        "NCBI_TOOL_EMAIL": "acrouse.uab@gmail.com",
+        "OMIM_API_KEY": "",
+        "BIORESEARCH_INVESTIGATIONS": ""
+      }
+    }
+  }
+}
