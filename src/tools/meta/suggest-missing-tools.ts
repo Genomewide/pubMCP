@@ -267,6 +267,21 @@ const TOOL_KNOWLEDGE_MAP: ToolInfo[] = [
       "quality-checking an investigation before concluding",
     ],
   },
+  {
+    name: "get_next_step",
+    category: "meta",
+    capabilities: [
+      "Determine the next action in a gene investigation based on completed steps",
+      "Map tool call history against the 7-phase protocol to find where you are",
+      "Return specific tool names, parameters, and reasoning patterns for next steps",
+    ],
+    useful_for: [
+      "figuring out what to do next in a multi-step investigation",
+      "resuming an interrupted investigation workflow",
+      "checking progress against the investigation protocol",
+      "getting pre-filled parameters for the next tool call",
+    ],
+  },
 ];
 
 /* ------------------------------------------------------------------ */

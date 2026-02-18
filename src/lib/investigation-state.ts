@@ -84,4 +84,5 @@ export const INVESTIGATION_TOOLS = new Set([
   "list_investigations",
   "get_investigation_file",
   "get_investigation_protocol",
+  "get_next_step",
 ]);

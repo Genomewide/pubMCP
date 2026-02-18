@@ -17,20 +17,20 @@ import { toolResult } from "../../types.js";
 /*  Protocol content                                                   */
 /* ------------------------------------------------------------------ */
 
-interface ProtocolStep {
+export interface ProtocolStep {
   step: number;
   tool: string;
   params: Record<string, string>;
   notes: string;
 }
 
-interface ProtocolPhase {
+export interface ProtocolPhase {
   name: string;
   description: string;
   steps: ProtocolStep[];
 }
 
-function buildToolSequencing(gene: string): ProtocolPhase[] {
+export function buildToolSequencing(gene: string): ProtocolPhase[] {
   return [
     {
       name: "Phase 1: Initialize & Resolve",
