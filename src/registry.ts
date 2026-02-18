@@ -1,5 +1,5 @@
 /**
- * Tool registry — imports and collects all 30 tool modules.
+ * Tool registry — imports and collects all 31 tool modules.
  */
 import type { ToolModule } from "./types.js";
 
@@ -44,6 +44,7 @@ import { pubtatorRelations } from "./tools/text-mining/pubtator-relations.js";
 // Category 9: Meta / Provenance
 import { logEvidence } from "./tools/meta/log-evidence.js";
 import { suggestMissingTools } from "./tools/meta/suggest-missing-tools.js";
+import { getInvestigationProtocol } from "./tools/meta/get-investigation-protocol.js";
 
 // Category 10: Investigation Persistence
 import { startInvestigation } from "./tools/investigation/start-investigation.js";
@@ -87,6 +88,7 @@ export const tools: Map<string, ToolModule> = new Map([
   // Meta
   [logEvidence.definition.name, logEvidence],
   [suggestMissingTools.definition.name, suggestMissingTools],
+  [getInvestigationProtocol.definition.name, getInvestigationProtocol],
   // Investigation Persistence
   [startInvestigation.definition.name, startInvestigation],
   [logReasoning.definition.name, logReasoning],

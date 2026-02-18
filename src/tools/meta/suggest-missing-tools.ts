@@ -252,6 +252,21 @@ const TOOL_KNOWLEDGE_MAP: ToolInfo[] = [
       "reviewing specific evidence or reasoning entries",
     ],
   },
+  {
+    name: "get_investigation_protocol",
+    category: "meta",
+    capabilities: [
+      "Return the full gene investigation protocol with tool sequencing and report template",
+      "Provide phase-specific guidance for data collection, synthesis, or report writing",
+      "Interpolate gene name into concrete tool call examples",
+    ],
+    useful_for: [
+      "learning how to conduct a thorough gene investigation",
+      "getting the 15-section report template and structure",
+      "understanding scientific reasoning patterns for gene analysis",
+      "quality-checking an investigation before concluding",
+    ],
+  },
 ];
 
 /* ------------------------------------------------------------------ */
